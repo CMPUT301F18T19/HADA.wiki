@@ -35,6 +35,6 @@
 | **Constraints** | If user is offline, system should load the locally stored list. <br> List needs to contain options to edit, delete, and add record to each problem.|
 | **Includes** | |
 | **Extends** | | 
-| **Related Artifacts** | | [US 01.02.01](User-Stories#us-010201) <br> [US 01.03.01](User-stories#us-010301) <br> [US 01.04.01](User-stories#us-010401) <br> [US 01.05.01](User-stories#us-010501) <br> [US 08.01.01](User-stories#us-080101)|
+| **Related Artifacts** |  [US 01.02.01](User-Stories#us-010201) <br> [US 01.03.01](User-stories#us-010301) <br> [US 01.04.01](User-stories#us-010401) <br> [US 01.05.01](User-stories#us-010501) <br> [US 08.01.01](User-stories#us-080101)|
 | **Notes** | |
 | **Open Issues** | |
