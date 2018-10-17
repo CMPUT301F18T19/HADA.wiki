@@ -23,39 +23,18 @@
 
 | **UCID** | UP-UC-2 |
 | --- | --- |
-| **Use Case Name** | ViewProblemList |
+| **Use Case Name** | EditUserProfile |
 | **Participating Actors** | Patient |
-| **Goal** | Patient can browse list of problems with titles, dates, and number of records. |
-| **Trigger** | Patient selects View Problem List option. |
-| **Precondition** | Patient |
+| **Goal** | Patient can edit the contact info related to their UserID |
+| **Trigger** | Patient selects edit contact info option. |
+| **Precondition** | Patient has created a profile|
 | **Postcondition** |  |
-| **Basic Flow** |1. System displays the list of problems, each with an edit, delete, and add record option. Each problem displays the corresponding title, date, and number of records.|
-| **Exceptions** |1. System fails to load list <br> 1.1 System displays error message <br> 1.2 System returns to step 1. |
+| **Basic Flow** |1. System displays various contact pieces of contact info, each editable. <br>2. User can click and edit each peice of info to their liking. <br>3. User selects the save button <br>4. System verifies info is valid <br>5. System displayes a message saying that the user info was updated. |
+| **Exceptions** |1. System detects invalid input <br> 1.1 System displays error message <br> 1.2 System returns to step 1. <br> 2. System fails to retrieve old info <br> 1.1 System displays error message <br> 1.2 System returns to step 1. |
 | **Qualities** | |
-| **Constraints** | If user is offline, system should load the locally stored list. <br> List needs to contain options to edit, delete problems.|
+| **Constraints** | If user is offline, system should load the locally stored list. <br> User info that has been entered must be valid.|
 | **Includes** | |
 | **Extends** | | 
-| **Related Artifacts** |  [US 01.02.01](User-Stories#us-010201) <br> [US 01.03.01](User-stories#us-010301) <br> [US 01.04.01](User-stories#us-010401) <br> [US 01.05.01](User-stories#us-010501) <br> [US 08.01.01](User-stories#us-080101)|
+| **Related Artifacts** |  [US 03.02.01](User-Stories#us-030201)|
 | **Notes** | |
 | **Open Issues** | |
-
-
-***
-
-| **UCID** | TB-UC-21 |
-| --- | --- |
-| **Use Case Name** | EDIT THIS INCLUDING THIS FEILD|
-| **Participating Actors** | Patient |
-| **Goal** | Edit details for an existing problem. |
-| **Trigger** | Patient selects Edit Problem option. |
-| **Precondition** | Patient is viewing Problems List and knows the problem they wish to edit. |
-| **Postcondition** | On success, patient is informed that the changes have been saved. |
-| **Basic Flow** | 1. System prompts user to enter new information. <br> 2. Patient enters the new information and presses the Save option. <br> 3. System saves the new problem information. <br> 4. System informs patient that changes have been saved.|
-| **Exceptions** | 3. Information to be saved is invalid. <br> 3.1 System displays an error. <br> 3.2 System returns to step 1. |
-| **Qualities** |  |
-| **Constraints** | If user is offline, the problem should be synced to server once network connection has returned. <br> Title maximum length must be at least 30 characters. <br> Description maximum length must be at least 300 characters. |
-| **Includes** |  |
-| **Extends** | TB-UC-2 | 
-| **Related Artifacts** | [US 01.03.01](User-Stories#us-010301) <br> [US 01.01.02](User-stories#us-010102) <br> [US 01.01.03](https://github.com/CMPUT301F18T19/HADA/wiki/User-Stories#us-010103) <br> [US 08.01.01](User-Stories#us-080101)|
-| **Notes** |  |
-| **Open Issues** |  |
