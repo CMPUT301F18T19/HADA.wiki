@@ -11,7 +11,7 @@
 | **Qualities** | |
 | **Constraints** | If user is offline, the record should be saved once network connection has returned. |
 | **Includes** | |
-| **Extends** | | 
+| **Extends** | TB-UC-2 | 
 | **Related Artifacts** | [US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
