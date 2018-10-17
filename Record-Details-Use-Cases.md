@@ -15,26 +15,3 @@
 | **Related Artifacts** | [US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
-
-
-***
-
-
-Needs work...
-| **UCID** | RD-UC-2 |
-| --- | --- |
-| **Use Case Name** | ViewProblemList |
-| **Participating Actors** | Patient |
-| **Goal** | Patient can browse list of problems with titles, dates, and number of records. |
-| **Trigger** | Patient selects View Problem List option. |
-| **Precondition** | Patient |
-| **Postcondition** |  |
-| **Basic Flow** |1. System displays the list of problems, each with an edit, delete, and add record option. Each problem displays the corresponding title, date, and number of records.|
-| **Exceptions** |1. System fails to load list <br> 1.1 System displays error message <br> 1.2 System returns to step 1. |
-| **Qualities** | |
-| **Constraints** | If user is offline, system should load the locally stored list. <br> List needs to contain options to edit, delete, and add record to each problem.|
-| **Includes** | |
-| **Extends** | | 
-| **Related Artifacts** |  [US 01.02.01](User-Stories#us-010201) <br> [US 01.03.01](User-stories#us-010301) <br> [US 01.04.01](User-stories#us-010401) <br> [US 01.05.01](User-stories#us-010501) <br> [US 08.01.01](User-stories#us-080101)|
-| **Notes** | |
-| **Open Issues** | |
