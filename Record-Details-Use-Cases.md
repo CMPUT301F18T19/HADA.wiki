@@ -9,10 +9,10 @@
 | **Basic Flow** | 1. System prompts patient to add a photo. <br>2.The patient then has an option to add a title and comment and geo-location. <br> 3. Patient may enter optional information. <br> 4. Patient chooses Save option. <br> 5. System saves the record. <br> 6. System informs user that the record was saved.|
 | **Exceptions** | 3. If photo fails to take/errors out. <br> 3.1 System displays an error <br> 3.2 System returns to step 1. <br> 4. System fails to save record. <br> 4.1 System displays an error <br> 4.2 System returns to step 1. |
 | **Qualities** | |
-| **Constraints** | If user is offline, the problem should be synced to server once network connection has returned.  |
+| **Constraints** | If user is offline, the record should be synced to server once network connection has returned.  |
 | **Includes** | |
 | **Extends** | TB-UC-2 | 
-| **Related Artifacts** | [US 02.01.01](User-Stories#us-020101) <br>[US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Related Artifacts** |[US 02.02.01](User-Stories#us-020201) <br> [US 02.03.01](User-Stories#us-020301) <br>[US 02.04.01](User-Stories#us-020401) <br>[US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 02.08.01](User-Stories#us-020801) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
 
@@ -34,6 +34,6 @@
 | **Constraints** | If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
 | **Includes** | |
 | **Extends** | TB-UC-2 | 
-| **Related Artifacts** | [US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Related Artifacts** | [US 02.01.01](User-Stories#us-020101) <br> [US 02.08.01](User-Stories#us-020801) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
