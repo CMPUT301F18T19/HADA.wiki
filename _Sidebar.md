@@ -6,6 +6,7 @@
 * [Record Details Use Cases](Record-Details-Use-Cases)
 * [User Profile Use Cases](User-Profile-Use-Cases)
 * [Care Provider Use Cases](Care-Provider-Use-Cases)
+* [Searching Use Cases](Searching-Use-Cases)
 
 ### Project Part 3
 
