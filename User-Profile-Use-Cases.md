@@ -1,6 +1,6 @@
 | **UCID** | UP-UC-1 |
 | --- | --- |
-| **Use Case Name** | UPDATE ALL FEILDS INCLUDING THIS ONE |
+| **Use Case Name** | UPDATE ALL FIELDS INCLUDING THIS ONE |
 | **Participating Actors** | Patient |
 | **Goal** | Patient adds a new problem |
 | **Trigger** | Patient chooses the Add Problem option |
