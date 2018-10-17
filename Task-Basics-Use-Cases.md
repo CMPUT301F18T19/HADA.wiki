@@ -59,3 +59,24 @@
 | **Related Artifacts** | [US 01.03.01](User-Stories#us-010301) <br> [US 01.01.02](User-stories#us-010102) <br> [US 01.01.03](https://github.com/CMPUT301F18T19/HADA/wiki/User-Stories#us-010103) <br> [US 08.01.01](User-Stories#us-080101)|
 | **Notes** |  |
 | **Open Issues** |  |
+
+
+***
+
+| **UCID** | TB-UC-22 |
+| --- | --- |
+| **Use Case Name** | DeleteProblem |
+| **Participating Actors** | Patient |
+| **Goal** | Delete a selected problem from problems list. |
+| **Trigger** | Patient selects the Delete Problem option. |
+| **Precondition** | Patient is viewing the Problems List and knows what problem to delete.  |
+| **Postcondition** | On success, patient is informed that the problem has been deleted. |
+| **Basic Flow** | 1. System prompts patient to confirm they wish to delete the problem. <br> 2. Patient selects the confirm option. <br> 3. System deletes the problem and informs patient that the problem has been deleted.|
+| **Exceptions** | 2. Patient selects the cancel option <br> 2.1 System returns to Problems List.   |
+| **Qualities** |  |
+| **Constraints** | If user is offline, the problem should be deleted from server once network connection has returned. |
+| **Includes** |  |
+| **Extends** | TB-UC-2 | 
+| **Related Artifacts** | [US 01.04.01](User-Stories#us-010401) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Notes** |  |
+| **Open Issues** |  |
