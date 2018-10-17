@@ -15,3 +15,25 @@
 | **Related Artifacts** | [US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
+
+
+***
+
+
+| **UCID** | RD-UC-2 |
+| --- | --- |
+| **Use Case Name** | ViewRecords |
+| **Participating Actors** | Patient |
+| **Goal** | Patient can browse list of records with all optional details included. |
+| **Trigger** | Patient chooses a problem from the list of problems. |
+| **Precondition** | Patient knows of the problem, has created a record for that problem. |
+| **Postcondition** | |
+| **Basic Flow** | 1. System displays the list of records, each with an edit, delete option. Each record displays the corresponding timstamp and/or some optional information if it was provided.|
+| **Exceptions** | 1. System fails to load list<br> 1.1 System displays error message<br> 1.2 System returns to step 1. |
+| **Qualities** | |
+| **Constraints** | If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
+| **Includes** | |
+| **Extends** | TB-UC-2 | 
+| **Related Artifacts** | [US 02.02.01](User-Stories#us-020201) <br> [US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Notes** | |
+| **Open Issues** | |
