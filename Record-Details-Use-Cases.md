@@ -37,3 +37,25 @@
 | **Related Artifacts** | [US 02.01.01](User-Stories#us-020101) <br> [US 02.08.01](User-Stories#us-020801) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
+
+
+***
+
+
+| **UCID** | RD-UC-3 |
+| --- | --- |
+| **Use Case Name** | AddPhotosToRecord |
+| **Participating Actors** | Patient |
+| **Goal** | Patient adds photo/s to record. |
+| **Trigger** | Patient chooses add photo button while viewing record. |
+| **Precondition** | Patient knows of the problem, has created a record for that problem. |
+| **Postcondition** | |
+| **Basic Flow** | 1. Patient selects a record <br>2. Patient selects add photos option <br> 3. System propmt patient to take/select photos <br>4. Patient takes/selects photos <br>5. System prompts to confirm <br>6. System inform of success|
+| **Exceptions** | 3. Camera/photo library failed to load <br>3.1 System notifies of error <br>3.2 returns to step 2 <br>5. Fails to save photos<br>5.1 Sytsem informs of error <br>5.2 return to step 2 |
+| **Qualities** | |
+| **Constraints** | Each photo must be no more than 65536 bytes in size. <br>Can select/take up to ten photos. <br>If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
+| **Includes** | |
+| **Extends** | RD-UC-2 | 
+| **Related Artifacts** | [US 09.06.01](User-Stories#us-090601) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
+| **Notes** | |
+| **Open Issues** | |
