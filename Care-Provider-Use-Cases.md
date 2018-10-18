@@ -6,7 +6,7 @@
 | **Trigger** | Care provider selects the add new patient option |
 | **Precondition** | Care provider knows the user id of the patient. |
 | **Postcondition** | On success, a new patient is added to the care providers patient list. |
-| **Basic Flow** | 1. System prompts the care provider to type in the user id <br> 2. Care provider types in the user id of the patient <br> 3. System checks for patient in user list <br> 4. System adds them to the list of patients that the care provider is assigned to <br\> 5. System informs the care provider that the patient was added successfully |
+| **Basic Flow** | 1. System prompts the care provider to type in the user id <br> 2. Care provider types in the user id of the patient <br> 3. System informs the care provider that the patient was added successfully |
 | **Exceptions** | 3 User id is not in the list <br>
 3.1 System shows appropriate error message to the care provider <br>
 3.2 Returns to step 1  |
