@@ -12,6 +12,6 @@
 | **Constraints** | If user is offline, the record should be saved once network connection has returned. <br> Title maximum length must be at least 30 characters. <br> Description maximum length must be at least 300 characters. |
 | **Includes** | |
 | **Extends** | | 
-| **Related Artifacts** | [US 01.01.01](User-Stories#us-010101) <br> [US 01.01.02](User-Stories#us-010102) <br> [US 01.01.03](https://github.com/CMPUT301F18T19/HADA/wiki/User-Stories#us-010103) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Related Artifacts** | [US 07.01.01](User-Stories#us-070101) <br> [US 07.01.02](User-Stories#us-070102) <br> [US 07.01.03](https://github.com/CMPUT301F18T19/HADA/wiki/User-Stories#us-070103) <br> |
 | **Notes** | |
 | **Open Issues** | |
