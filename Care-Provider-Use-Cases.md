@@ -1,5 +1,27 @@
 | **UCID** | CP-UC-1 |
 | --- | --- |
+| **Use Case Name** | ViewPatientList |
+| **Participating Actors** | Care Provider |
+| **Goal** | Care Provider views their patient list |
+| **Trigger** | Care provider selects the view patient list option |
+| **Precondition** | Care provider is logged in. |
+| **Postcondition** | On success, there is a list of patients assigned to the care provider. |
+| **Basic Flow** | 1. Care provider clicks on the view patient list button <br> 2. System displays the list of patients that is assigned to the care provider |
+| **Exceptions** | |
+| **Qualities** | |
+| **Constraints** | |
+| **Includes** | |
+| **Extends** | | 
+| **Related Artifacts** | [US 06.01.01](User-Stories#us-060101) <br> |
+| **Notes** | |
+| **Open Issues** | |
+
+
+***
+
+
+| **UCID** | CP-UC-2 |
+| --- | --- |
 | **Use Case Name** | AddNewPatient |
 | **Participating Actors** | Care Provider |
 | **Goal** | Care Provider adds a patient to their patient list |
@@ -11,7 +33,51 @@
 | **Qualities** | |
 | **Constraints** | If user is offline, the record should be saved once network connection has returned. <br> |
 | **Includes** | |
-| **Extends** | | 
+| **Extends** | CP-UC-1 | 
 | **Related Artifacts** | [US 07.01.01](User-Stories#us-070101) <br> [US 08.01.01](User-Stories#us-08010) <br> |
+| **Notes** | |
+| **Open Issues** | |
+
+
+***
+
+
+| **UCID** | CP-UC-3 |
+| --- | --- |
+| **Use Case Name** | ViewPatientList |
+| **Participating Actors** | Care Provider |
+| **Goal** | Care Provider views a assigned patients problems |
+| **Trigger** | Care provider selects the patient from the list |
+| **Precondition** | There is at least one patient in the list. |
+| **Postcondition** | On success, the patients problem is displayed to the care provider. |
+| **Basic Flow** | 1. Care provider clicks on the patient from the list <br> 2. System displays the patients problems |
+| **Exceptions** | |
+| **Qualities** | |
+| **Constraints** | |
+| **Includes** | |
+| **Extends** | CP-UC-1 | 
+| **Related Artifacts** | [US 07.01.02](User-Stories#us-070102) <br> |
+| **Notes** | |
+| **Open Issues** | |
+
+
+***
+
+
+| **UCID** | CP-UC-4 |
+| --- | --- |
+| **Use Case Name** | AddCommentOnPatientsProblem |
+| **Participating Actors** | Care Provider |
+| **Goal** | Care Provider views their patient list |
+| **Trigger** | Care provider selects the add comment option |
+| **Precondition** | The patient has at least one problem to comment on. |
+| **Postcondition** | On success, a comment is added to the problem. |
+| **Basic Flow** | 1. Care provider clicks on a patient from the list <br> 2. System displays the list of the patients problems <br> 3. Care provider clicks on a problem <br> 4. System displays the problem <br> 5. Care provider clicks on the add comment button <br> 6. System prompts the care provider to type out a comment <br> 7. Care provider types out a comment and saves it |
+| **Exceptions** | |
+| **Qualities** | |
+| **Constraints** | If user is offline, the comment should be saved once network connection has returned. <br> |
+| **Includes** | |
+| **Extends** | CP-US-3 | 
+| **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> [US 08.01.01](User-Stories#us-08010) <br> |
 | **Notes** | |
 | **Open Issues** | |
