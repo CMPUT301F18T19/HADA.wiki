@@ -49,13 +49,35 @@
 | **Goal** | Patient adds photo/s to record. |
 | **Trigger** | Patient chooses add photo button while viewing record. |
 | **Precondition** | Patient knows of the problem, has created a record for that problem. |
-| **Postcondition** | |
+| **Postcondition** | Photo/s appear in the record file. |
 | **Basic Flow** | 1. Patient selects a record <br>2. Patient selects add photos option <br> 3. System propmt patient to take/select photos <br>4. Patient takes/selects photos <br>5. System prompts to confirm <br>6. System inform of success|
 | **Exceptions** | 3. Camera/photo library failed to load <br>3.1 System notifies of error <br>3.2 returns to step 2 <br>5. Fails to save photos<br>5.1 Sytsem informs of error <br>5.2 return to step 2 |
 | **Qualities** | |
 | **Constraints** | Each photo must be no more than 65536 bytes in size. <br>Can select/take up to ten photos. <br>If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
 | **Includes** | |
 | **Extends** | RD-UC-2 | 
-| **Related Artifacts** | [US 09.06.01](User-Stories#us-090601) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
+| **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
+| **Notes** | |
+| **Open Issues** | |
+
+
+***
+
+
+| **UCID** | RD-UC-4 |
+| --- | --- |
+| **Use Case Name** | ViewPhotosInRecord |
+| **Participating Actors** | Patient and care provider |
+| **Goal** | Patient/CP views a photo that is in a record.  |
+| **Trigger** | Patient/CP selects a photo from a record. |
+| **Precondition** | Patient knows of the problem, has created a record for that problem, and has added photos to the record. |
+| **Postcondition** | Photo is blown up to fill screen.|
+| **Basic Flow** | 1. Patient selects a record <br>2. Patient selects a photo from the record <br>3. Photo is blown up to size of screen|
+| **Exceptions** | 1.Record details fail to load <br>1.1 System notifies of error <br>1.2 returns to step 1 <br> |
+| **Qualities** | |
+| **Constraints** | Each photo must be no more than 65536 bytes in size. |
+| **Includes** | |
+| **Extends** | RD-UC-2 | 
+| **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 09.02.01](User-Stories#us-090201) <br> [US 09.03.01](User-Stories#us-090301) <br> |
 | **Notes** | |
 | **Open Issues** | |
