@@ -20,7 +20,7 @@
 ***
 
 
-| **UCID** | CP-UC-2 |
+| **UCID** | CP-UC-1-1 |
 | --- | --- |
 | **Use Case Name** | AddNewPatient |
 | **Participating Actors** | Care Provider |
@@ -42,9 +42,9 @@
 ***
 
 
-| **UCID** | CP-UC-3 |
+| **UCID** | CP-UC-1-2 |
 | --- | --- |
-| **Use Case Name** | ViewPatientList |
+| **Use Case Name** | ViewPatientProblems |
 | **Participating Actors** | Care Provider |
 | **Goal** | Care Provider views a assigned patients problems |
 | **Trigger** | Care provider selects the patient from the Patient List |
@@ -64,7 +64,7 @@
 ***
 
 
-| **UCID** | CP-UC-4 |
+| **UCID** | CP-UC-1-2-1 |
 | --- | --- |
 | **Use Case Name** | AddCommentOnPatientsProblem |
 | **Participating Actors** | Care Provider |
@@ -77,7 +77,7 @@
 | **Qualities** | |
 | **Constraints** | If user is offline, the comment should be saved once network connection has returned. <br> |
 | **Includes** | |
-| **Extends** | CP-UC-3 | 
+| **Extends** | CP-UC-1-2 | 
 | **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> [US 08.01.01](User-Stories#us-08010) <br> |
 | **Notes** | |
 | **Open Issues** | |
