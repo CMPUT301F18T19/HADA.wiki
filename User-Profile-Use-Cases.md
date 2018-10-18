@@ -30,7 +30,7 @@
 | **Precondition** | Patient has created a profile|
 | **Postcondition** |  |
 | **Basic Flow** |1. System displays various contact pieces of contact info, each editable. <br>2. User can click and edit each peice of info to their liking. <br>3. User selects the save button <br>4. System verifies info is valid <br>5. System displayes a message saying that the user info was updated. |
-| **Exceptions** |1. System detects invalid input <br> 1.1 System displays error message <br> 1.2 System returns to step 1. <br> 2. System fails to retrieve old info <br> 1.1 System displays error message <br> 1.2 System returns to step 1. |
+| **Exceptions** |1. System fails to retrieve old info <br> 1.1 System displays error message <br> 1.2 System returns to step 1. <br> 4. System detects invalid input <br> 4.1 System displays error message <br> 4.2 System returns to step 1.  |
 | **Qualities** | |
 | **Constraints** | If user is offline, system should load the locally stored list. <br> User info that has been entered must be valid.|
 | **Includes** | |
