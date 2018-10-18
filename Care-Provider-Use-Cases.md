@@ -6,8 +6,8 @@
 | **Trigger** | Care provider selects the view patient list option |
 | **Precondition** | Care provider is logged in. |
 | **Postcondition** | On success, there is a list of patients assigned to the care provider. |
-| **Basic Flow** | 1. Care provider selects the view patient list button <br> 2. System displays the list of patients that is assigned to the care provider |
-| **Exceptions** | |
+| **Basic Flow** | 1. System displays the list of patients that is assigned to the care provider |
+| **Exceptions** | 1. List fails to load <br> 1.1 System displays error message <br> 1.2 System returns to step 1. |
 | **Qualities** | |
 | **Constraints** | |
 | **Includes** | |
@@ -47,11 +47,11 @@
 | **Use Case Name** | ViewPatientList |
 | **Participating Actors** | Care Provider |
 | **Goal** | Care Provider views a assigned patients problems |
-| **Trigger** | Care provider selects the patient from the list |
+| **Trigger** | Care provider selects the patient from the Patient List |
 | **Precondition** | There is at least one patient in the list. |
 | **Postcondition** | On success, the patients problem is displayed to the care provider. |
-| **Basic Flow** | 1. Care provider selects the patient from the list <br> 2. System displays the patients problems |
-| **Exceptions** | |
+| **Basic Flow** |  1. System displays the problems associate with the patient. |
+| **Exceptions** | 1. System fails to load patient problems. <br> 1.1 System returns to step 1.|
 | **Qualities** | |
 | **Constraints** | |
 | **Includes** | |
@@ -73,7 +73,7 @@
 | **Precondition** | The patient has at least one problem to comment on. |
 | **Postcondition** | On success, a comment is added to the problem. |
 | **Basic Flow** | 1. Care provider selects a patient from the list <br> 2. System displays the list of the patients problems <br> 3. Care provider selects a problem <br> 4. System displays the problem <br> 5. Care provider selects the add comment button <br> 6. System prompts the care provider to type out a comment <br> 7. Care provider types out a comment <br> 8. System prompts care provider to select visibility of comment <br> 9. Care provider selects one option <br> 10. System shows that the comment was added successfully |
-| **Exceptions** | |
+| **Exceptions** |  |
 | **Qualities** | |
 | **Constraints** | If user is offline, the comment should be saved once network connection has returned. <br> |
 | **Includes** | |
