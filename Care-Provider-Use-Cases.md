@@ -72,7 +72,7 @@
 | **Trigger** | Care provider selects the add comment option |
 | **Precondition** | The patient has at least one problem to comment on. |
 | **Postcondition** | On success, a comment is added to the problem. |
-| **Basic Flow** | 1. Care provider selects a patient from the list <br> 2. System displays the list of the patients problems <br> 3. Care provider selects a problem <br> 4. System displays the problem <br> 5. Care provider selects the add comment button <br> 6. System prompts the care provider to type out a comment <br> 7. Care provider types out a comment and saves it |
+| **Basic Flow** | 1. Care provider selects a patient from the list <br> 2. System displays the list of the patients problems <br> 3. Care provider selects a problem <br> 4. System displays the problem <br> 5. Care provider selects the add comment button <br> 6. System prompts the care provider to type out a comment <br> 7. Care provider types out a comment <br> 8. System prompts care provider to select visibility of comment <br> 9. Care provider selects one option <br> 10. System shows that the comment was added successfully |
 | **Exceptions** | |
 | **Qualities** | |
 | **Constraints** | If user is offline, the comment should be saved once network connection has returned. <br> |
