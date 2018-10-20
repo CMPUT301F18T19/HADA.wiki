@@ -15,6 +15,7 @@
 | **Related Artifacts** |[US 02.02.01](User-Stories#us-020201) <br> [US 02.03.01](User-Stories#us-020301) <br>[US 02.04.01](User-Stories#us-020401) <br>[US 02.05.01](User-Stories#us-020501) <br> [US 02.06.01](User-Stories#us-020601) <br> [US 02.08.01](User-Stories#us-020801) <br> [US 08.01.01](User-Stories#us-080101) |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Joe|
 
 
 ***
@@ -37,6 +38,7 @@
 | **Related Artifacts** | [US 02.01.01](User-Stories#us-020101) <br> [US 02.02.01](User-Stories#us-020201) <br>[US 02.03.01](User-Stories#us-020301) <br>[US 02.04.01](User-Stories#us-020401) <br>[US 02.05.01](User-Stories#us-020501) <br>[US 02.06.01](User-Stories#us-020601) <br>[US 02.08.01](User-Stories#us-020801)|
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Joe|
 
 
 ***
@@ -59,6 +61,7 @@
 | **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 02.09.01](User-Stories#us-020901) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Joe|
 
 
 ***
@@ -81,3 +84,48 @@
 | **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 09.02.01](User-Stories#us-090201) <br> [US 09.03.01](User-Stories#us-090301) <br> |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Joe|
+
+***
+
+| **UCID** | RD-UC-5 |
+| --- | --- |
+| **Use Case Name** | PatientAddProblemBodyLocation |
+| **Participating Actors** | Patient |
+| **Goal** | Patient has a point location on a body-location photo |
+| **Trigger** | Patient selects the add point location option |
+| **Precondition** | Patient knows the location on the body where their problem is |
+| **Postcondition** | A point (pin) is placed on the body-location photo where the problem is |
+| **Basic Flow** | 1. Patient selects the add point location option <br> 2. System brings up the body-location photos and prompts the patient to select a location <br> 3. Patient selects the location <br> 4. System displays a success message |
+| **Exceptions** | 2. System fails to bring up body-location photos <br> 2.1 System displays appropriate error message <br> System returns to step 1 <br> 4. System fails to save point location <br> 4.1 System displays appropriate error message <br> 4.2 System returns to step 1 |
+| **Qualities** | |
+| **Constraints** | If user is offline, the record should be synced to server once network connection has returned. |
+| **Includes** | |
+| **Extends** | RD-UC-1 | 
+| **Related Artifacts** | [US 02.04.01](User-Stories#us-020401) <br> [US 11.02.01](User-Stories#us-110201) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Notes** | |
+| **Open Issues** | |
+| **Written By** | Chris |
+
+
+***
+
+
+| **UCID** | RD-UC-6 |
+| --- | --- |
+| **Use Case Name** | PatientViewProblemBodyLocation |
+| **Participating Actors** | Patient |
+| **Goal** | Patient views fullsize image of body-location photos with a point where the problem is. |
+| **Trigger** | Patient selects the body-location photo |
+| **Precondition** | A point has been placed on the body-location photo |
+| **Postcondition** | The body-location photo is blown up to fullsize |
+| **Basic Flow** | 1. Patient selects the body-location photo <br> 2. System blows up the body-location photo to fullsize |
+| **Exceptions** | 2. System cannot load the fullsize body-location photo <br> 2.1 System displays appropriate error message <br> 2.2 System returns to step 1 |
+| **Qualities** | |
+| **Constraints** | |
+| **Includes** | |
+| **Extends** | | 
+| **Related Artifacts** | [US 11.04.01](User-Stories#us-110401) |
+| **Notes** | |
+| **Open Issues** | |
+| **Written By** | Chris |
