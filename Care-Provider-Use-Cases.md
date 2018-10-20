@@ -81,7 +81,7 @@
 | **Constraints** | |
 | **Includes** | |
 | **Extends** | CP-UC-1-2 | 
-| **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> |
+| **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> [US 02.07.01](User-Stories#us-070103)|
 | **Notes** | |
 | **Open Issues** | |
-| **Written By** | Chris |
+| **Written By** | Chris, revised by Anders |
