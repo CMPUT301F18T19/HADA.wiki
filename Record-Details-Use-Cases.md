@@ -50,8 +50,8 @@
 | **Trigger** | Patient chooses add photo button while viewing record. |
 | **Precondition** | Patient knows of the problem, has created a record for that problem. |
 | **Postcondition** | Photo/s appear in the record file. |
-| **Basic Flow** | 1. Patient selects a record <br>2. Patient selects add photos option <br> 3. System propmt patient to take/select photos <br>4. Patient takes/selects photos <br>5. System prompts to confirm <br>6. System inform of success|
-| **Exceptions** | 3. Camera/photo library failed to load <br>3.1 System notifies of error <br>3.2 returns to step 2 <br>5. Fails to save photos<br>5.1 Sytsem informs of error <br>5.2 return to step 2 |
+| **Basic Flow** | 1. Patient selects a record <br>2. Patient selects add photos option <br> 3. System propmt patient to take/select photos <br>4.If previous photo record exists, it is displayed to help patient take consistent photos.<br>5. Patient takes/selects photos <br>6. System prompts to confirm <br>7. System inform of success|
+| **Exceptions** | 3. Camera/photo library failed to load <br>3.1 System notifies of error <br>3.2 returns to step 2 <br>6. Fails to save photos<br>6.1 Sytsem informs of error <br>6.2 return to step 2 |
 | **Qualities** | |
 | **Constraints** | Each photo must be no more than 65536 bytes in size. <br>Can select/take up to ten photos. <br>If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
 | **Includes** | |
