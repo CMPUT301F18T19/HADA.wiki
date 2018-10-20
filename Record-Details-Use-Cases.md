@@ -56,7 +56,7 @@
 | **Constraints** | Each photo must be no more than 65536 bytes in size. <br>Can select/take up to ten photos. <br>If user is offline, system should load the locally stored list. List needs to contain options to edit, delete, and add a record.  |
 | **Includes** | |
 | **Extends** | RD-UC-2 | 
-| **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
+| **Related Artifacts** | [US 02.06.01](User-Stories#us-020601) <br>[US 02.09.01](User-Stories#us-020901) <br>[US 09.01.01](User-Stories#us-090101) <br> [US 09.01.02](User-Stories#us-090102) <br> |
 | **Notes** | |
 | **Open Issues** | |
 
