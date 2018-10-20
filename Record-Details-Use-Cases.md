@@ -24,7 +24,7 @@
 | --- | --- |
 | **Use Case Name** | ViewRecord |
 | **Participating Actors** | Patient |
-| **Goal** | Patient can browse list details for a  record. |
+| **Goal** | Patient can browse details for a  record. |
 | **Trigger** | Patient chooses a record from the list of records. |
 | **Precondition** | Patient knows of the problem, has created a record for that problem. |
 | **Postcondition** | |
