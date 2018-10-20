@@ -15,6 +15,7 @@
 | **Related Artifacts** | [US 06.01.01](User-Stories#us-060101) <br> |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Chris |
 
 
 ***
@@ -37,6 +38,7 @@
 | **Related Artifacts** | [US 07.01.01](User-Stories#us-070101) <br> [US 08.01.01](User-Stories#us-08010) <br> |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Chris |
 
 
 ***
@@ -49,16 +51,17 @@
 | **Goal** | Care Provider views a assigned patients problems |
 | **Trigger** | Care provider selects the patient from the Patient List |
 | **Precondition** | There is at least one patient in the list. |
-| **Postcondition** | On success, the patients problem is displayed to the care provider. |
-| **Basic Flow** |  1. System displays the problems associate with the patient. |
-| **Exceptions** | 1. System fails to load patient problems. <br> 1.1 System returns to step 1.|
+| **Postcondition** | On success, the patients problems is displayed to the care provider. |
+| **Basic Flow** | 1. Care provider selects the patient from the list <br> 2. System displays the problems associate with the patient. |
+| **Exceptions** | 2. System fails to load patient problems. <br> 2.1 System displays appropriate error message <br> 2.2 System returns to step 1 |
 | **Qualities** | |
 | **Constraints** | |
 | **Includes** | |
 | **Extends** | CP-UC-1 | 
 | **Related Artifacts** | [US 07.01.02](User-Stories#us-070102) <br> |
 | **Notes** | |
-| **Open Issues** | |
+| **Open Issues** |
+| **Written By** | Chris |
 
 
 ***
@@ -68,16 +71,17 @@
 | --- | --- |
 | **Use Case Name** | AddCommentOnPatientsProblem |
 | **Participating Actors** | Care Provider |
-| **Goal** | Care provider adds comment record to a problem |
+| **Goal** | Care Provider adds a comment on a patients problem |
 | **Trigger** | Care provider selects the add comment option |
 | **Precondition** | The patient has at least one problem to comment on. |
 | **Postcondition** | On success, a comment is added to the problem. |
-| **Basic Flow** | 1. Care provider selects a patient from the list <br> 2. System displays the list of the patients problems <br> 3. Care provider selects a problem <br> 4. System displays the problem <br> 5. Care provider selects the add comment button <br> 6. System prompts the care provider to type out a comment <br> 7. Care provider types out a comment <br> 8. System prompts care provider to select visibility of comment <br> 9. Care provider selects one option <br> 10. System shows that the comment was added successfully |
-| **Exceptions** |  |
+| **Basic Flow** | 1. Care provider selects the add comment option <br> 2. System prompts the care provider to type out a comment <br> 2. Care provider types out a comment <br> 3. System saves comment and shows that the comment was added successfully |
+| **Exceptions** | 3. System fails to add comment <br> 3.1 System displays error message <br> 3.2 System returns to step 1 |
 | **Qualities** | |
-| **Constraints** | If user is offline, the comment should be saved once network connection has returned. <br> |
+| **Constraints** | |
 | **Includes** | |
 | **Extends** | CP-UC-1-2 | 
-| **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> [US 08.01.01](User-Stories#us-08010) <br> |
+| **Related Artifacts** | [US 07.01.03](User-Stories#us-070103) <br> |
 | **Notes** | |
 | **Open Issues** | |
+| **Written By** | Chris |
