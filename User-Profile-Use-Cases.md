@@ -61,3 +61,22 @@
 | **Notes** | |
 | **Open Issues** | |
 | **Written By** | Anders |
+
+| **UCID** | UP-UC-4 |
+| --- | --- |
+| **Use Case Name** | PatientUploadBodyPhotos |
+| **Participating Actors** | Patient |
+| **Goal** | Patient replaces default body photos with ones taken by themselves. |
+| **Trigger** | Patient selects the edit user profile option. |
+| **Precondition** | Patient has at least 2 photos already or a camera. |
+| **Postcondition** | Default body photos are replaced by user taken ones. |
+| **Basic Flow** | 1. Patient selects the body photo on the edit screen <br> 2. System prompts the Patient to select/take at least 2 photos <br> 3. Patient selects/takes at least 2 photos and submits them <br> 4. System displays a success message when the photos are uploaded |
+| **Exceptions** | 3. Patient selects less than two photos <br> 3.1 System displays a message reminding the patient to select/take 2 photos 3.2 System returns to step 2 <br> 4. System fails to upload the photos <br> 4.1 System displays appropriate error message <br> System returns to step 2 |
+| **Qualities** | |
+| **Constraints** | If user is offline, system should save the photos locally and then upload them when internet connection is reestablished. <br> The user should upload front and back photos as the two base photos |
+| **Includes** |  |
+| **Extends** | UP-UC-1 <br> UP-UC-2 | 
+| **Related Artifacts** | [US 11.01.01](User-Stories#us-110101) <br> [US 11.03.01](User-Stories#us-110301) <br> [US 08.01.01](User-Stories#us-080101) |
+| **Notes** | |
+| **Open Issues** | |
+| **Written By** | Chris|
