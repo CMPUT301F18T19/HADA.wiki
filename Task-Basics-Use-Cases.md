@@ -61,7 +61,7 @@
 | **Related Artifacts** | [US 01.03.01](User-Stories#us-010301) <br> [US 01.01.02](User-stories#us-010102) <br> [US 01.01.03](https://github.com/CMPUT301F18T19/HADA/wiki/User-Stories#us-010103) <br> [US 08.01.01](User-Stories#us-080101)|
 | **Notes** |  |
 | **Open Issues** |  |
-| ** Written By** | Anders | 
+| **Written By** | Anders | 
 
 
 ***
@@ -123,4 +123,4 @@
 | **Related Artifacts** |[US 02.09.01](User-Stories#us-020901)<br> [US 02.10.01](User-Stories#us-021001) <br> [US 08.01.01](User-Stories#us-080101)|
 | **Notes** | |
 | **Open Issues** | |
-| ** Written By** | Joe |
+| **Written By** | Joe |
