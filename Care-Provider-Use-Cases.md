@@ -68,7 +68,7 @@
 | --- | --- |
 | **Use Case Name** | AddCommentOnPatientsProblem |
 | **Participating Actors** | Care Provider |
-| **Goal** | Care Provider views their patient list |
+| **Goal** | Care provider adds comment record to a problem |
 | **Trigger** | Care provider selects the add comment option |
 | **Precondition** | The patient has at least one problem to comment on. |
 | **Postcondition** | On success, a comment is added to the problem. |
