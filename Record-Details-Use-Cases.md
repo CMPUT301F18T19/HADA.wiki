@@ -4,10 +4,10 @@
 | **Participating Actors** | Patient |
 | **Goal** | Patient adds a new record |
 | **Trigger** | Patient chooses the Add record option while viewing a problem |
-| **Precondition** | Patient knows of the problem, and can provide a photo. |
+| **Precondition** | Patient knows of the problem. |
 | **Postcondition** | On success, patient is informed that record has been saved, and the list of records is updated. |
-| **Basic Flow** | 1. System prompts patient to add a photo. <br>2.The patient then has an option to add a title and comment and geo-location. <br> 3. Patient may enter optional information. <br> 4. Patient chooses Save option. <br> 5. System saves the record. <br> 6. System informs user that the record was saved.|
-| **Exceptions** | 3. If photo fails to take/errors out. <br> 3.1 System displays an error <br> 3.2 System returns to step 1. <br> 5. System fails to save record. <br> 5.1 System displays an error <br> 5.2 System returns to step 1. |
+| **Basic Flow** | 1. Patient selects add record option. <br>2.The patient then has an option to add a photo, title, comment, and geo-location. <br> 3. Patient may enter the optional information. <br> 4. Patient chooses Save option. <br> 5. System saves the record. <br> 6. System informs user that the record was saved.|
+| **Exceptions** | 2. If photo fails to take/errors out. <br> 3.1 System displays an error <br> 3.2 System returns to step 1. <br> 5. System fails to save record. <br> 5.1 System displays an error <br> 5.2 System returns to step 1. |
 | **Qualities** | |
 | **Constraints** | If user is offline, the record should be synced to server once network connection has returned.  |
 | **Includes** | |
