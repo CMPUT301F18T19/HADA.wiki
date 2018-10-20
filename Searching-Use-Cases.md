@@ -1,6 +1,6 @@
 | **UCID** | S-UC-1 |
 | --- | --- |
-| **Use Case Name** | SearchForKeywords |
+| **Use Case Name** | SearchByKeywords |
 | **Participating Actors** | User (Patient or Care Provider) |
 | **Goal** | Retrieving problems and/or records with specified matching keywords |
 | **Trigger** | User selects Search option |
