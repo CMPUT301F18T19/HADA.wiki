@@ -57,7 +57,7 @@
 | **Constraints** | |
 | **Includes** | |
 | **Extends** | | 
-| **Related Artifacts** |  [US 03.02.01](User-Stories#us-030301)|
+| **Related Artifacts** |  [US 03.03.01](User-Stories#us-030301)|
 | **Notes** | |
 | **Open Issues** | |
 | **Written By** | Anders |
