@@ -1,6 +1,6 @@
 | **UCID** | S-UC-1 |
 | --- | --- |
-| **Use Case Name** | SearchForKeywords |
+| **Use Case Name** | SearchByKeywords |
 | **Participating Actors** | User (Patient or Care Provider) |
 | **Goal** | Retrieving problems and/or records with specified matching keywords |
 | **Trigger** | User selects Search option |
@@ -15,3 +15,4 @@
 | **Related Artifacts** | [US 04.01.01](User-Stories#US-040101) <br> [US 04.02.01](User-Stories#US-040201) <br> [US 04.03.01](User-Stories#US-040301) |
 | **Notes** | |
 | **Open Issues** | |
+|**Written By** | Anders |
