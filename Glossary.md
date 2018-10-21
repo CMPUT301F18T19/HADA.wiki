@@ -1,8 +1,8 @@
 | Terms             | Definition   |
 | :----------------------------|:-------------|
-|**<a id="body-location"></a>Body location**| A reference to a photo indicating which area of the body the photo was taken on.
+|**Body location**| A reference to a photo indicating which area of the body the photo was taken on.
 |**<a id="care-provider"></a>Care provider**| One of the [users](#user) of the application; care provider is a medical professional who monitors and tracks the changes of a [patient](#patient)'s problem overtime, and comments to a patient's problem records.
-|**<a id="geo-location"></a>Geo location**|
+|**Geo location**|
 |**HADA**| Application's name; 肌 pronounced hada, is the japanese character for skin.
 |**<a id="patient"></a>Patient**| One of the users of the application; a patient is a person who is seeing a medical professional for a problem they have, who monitors and records changes of a problem overtime.
 |**<a id="problem"></a>Problem**| A medical problem that needs to be monitored and recorded by the [patient](#patient). It is denoted as a title, date started, and a brief description in the app.
