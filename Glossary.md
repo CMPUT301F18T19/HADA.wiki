@@ -1,5 +1,5 @@
 | Terms             | Definition   |
-| :----------------|:-------------|
+| :----------------------------|:-------------|
 |**<a id="body-location"></a>Body location**| A reference to a photo indicating which area of the body the photo was taken on.
 |**<a id="care-provider"></a>Care provider**| One of the [users](#user) of the application; care provider is a medical professional who monitors and tracks the changes of a [patient](#patient)'s problem overtime, and comments to a patient's problem records.
 |**<a id="geo-location"></a>Geo location**|
