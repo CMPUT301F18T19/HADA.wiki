@@ -9,6 +9,7 @@
 * [Searching Use Cases](Searching-Use-Cases)
 * [Geolocation and Maps Use Cases](Geolocation-and-Maps-Use-Cases)
 * [Glossary](Glossary)
+* [Information Sources](Information sources)
 
 ### Project Part 3
 
