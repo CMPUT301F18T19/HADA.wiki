@@ -41,7 +41,8 @@ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
 You should have received a copy of the [GNU General Public License](https://github.com/CMPUT301F18T19/HADA/blob/master/LICENSE)
-along with this program.  If not, see <https://www.gnu.org/licenses/>.</br>
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
 Author emails:  argoebel@ualberta.ca, adj@ualberta.ca, tianyi7@ualberta.ca, 
 capenner@ualberta.ca, potentie@ualberta.ca, jrobock@ualberta.ca
 
