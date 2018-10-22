@@ -127,7 +127,10 @@ Body-locations
 |addBodyLocation |Unassigned    |
 
 
-
+## Wow Factors
+Not required, but would improve project. 
+- Data encryption
+- Method to allow patients to directly send problems/records to a care provider to comment on them
 
 
 
