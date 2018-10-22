@@ -10,8 +10,30 @@
 ## October 22 - November 2, Project Part 3
 Focus on basic functionality.
 
-Use cases covered:
+### Use cases covered:
+Task Basics
+- TB-UC-1
+- TB-UC-2
+- TB-UC-2-1
+- TB-UC-2-2
+- TB-UC-2-3
 
+Record Details
+- RD-UC-1
+- RD-UC-2
+
+User Profile
+- UP-UC-1
+- UP-UC-2
+- UP-UC-3
+
+Care Provider
+- CP-UC-1
+- CP-UC-1-1
+- CP-UC-1-2
+- CP-UC-1-2-1
+
+### User stories covered:
 Task Basics
 - US 01.01.01
 - US 01.01.02
@@ -44,10 +66,9 @@ Care Provider
 |----------------|--------------|
 |addUser         |Unassigned    |
 |editUser        |Unassigned    |
-|addEntry        |Unassigned    |
-|editEntry       |Unassigned    |
-|delEntry        |Unassigned    |
-|addRecords      |Unassigned    |
+|addProblem      |Unassigned    |
+|editProblem     |Unassigned    |
+|delProblem      |Unassigned    |
 |viewProblems    |Unassigned    |
 |doctorAddComment|Unassigned    |
 |doctorPatients  |Unassigned    |
@@ -59,8 +80,22 @@ Care Provider
 ## November 5 - November 20, Project Part 4
 Focus on structure.
 
-Use cases covered:
+### Use cases covered:
+Geolocation and Maps
+- G-UC-1
 
+Searching
+- S-UC-1
+
+Record Details
+- RD-UC-3
+- RD-UC-5
+
+User Profile
+- UP-UC-4
+
+
+### User stories covered:
 Task Basics
 - US 01.05.01
 
@@ -99,8 +134,19 @@ Geolocation and Maps
 ## November 26 - November 30 - Project Part 5
 Focus on visual aspects
 
-Use cases covered:
+### Use cases covered:
+Geolocation and Maps
+- G-UC-2
+- G-UC-3
 
+Task Basics
+ - TB-UC-3
+
+Record Details
+- RD-UC-4
+- RD-UC-6
+
+### User stories covered:
 Record Details
 - US 02.04.01
 - US 02.09.01
