@@ -8,8 +8,8 @@
 * [Care Provider Use Cases](Care-Provider-Use-Cases)
 * [Searching Use Cases](Searching-Use-Cases)
 * [Geolocation and Maps Use Cases](Geolocation-and-Maps-Use-Cases)
-* [Glossary](Glossary)
-* [Information Sources](Information sources)
+* [Glossary](glossary)
+* [Information Sources](information-sources)
 
 ### Project Part 3
 
