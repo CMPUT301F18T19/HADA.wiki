@@ -26,8 +26,8 @@ Licence
 ----------------
 ```
 This is a group project for CMPUT 301 course at the University of Alberta
-Copyright (C) 2018  Anders Johnson, Alex Li, Cristopher Penner, 
-Joseph Potentier-Neal, Jason Robock, 
+Copyright (C) 2018  Austin Goebel, Anders Johnson, Alex Li, 
+Cristopher Penner, Joseph Potentier-Neal, Jason Robock
 ```
 
 This program is free software: you can redistribute it and/or modify
@@ -42,6 +42,6 @@ GNU General Public License for more details.
 
 You should have received a copy of the [GNU General Public License](https://github.com/CMPUT301F18T19/HADA/blob/master/LICENSE)
 along with this program.  If not, see <https://www.gnu.org/licenses/>.</br>
-Author emails:  adj@ualberta.ca, tianyi7@ualberta.ca, capenner@ualberta.ca, 
-potentie@ualberta.ca, argoebel@ualberta.ca, jrobock@ualberta.ca
+Author emails:  argoebel@ualberta.ca, adj@ualberta.ca, tianyi7@ualberta.ca, 
+capenner@ualberta.ca, potentie@ualberta.ca, jrobock@ualberta.ca
 
