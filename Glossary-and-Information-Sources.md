@@ -24,24 +24,24 @@ Related products
 
 Licence
 ----------------
-`
-# This is a group project for CMPUT 301 course at the University of Alberta
-# Copyright (C) 2018  Anders Johnson, Alex Li, Cristopher Penner, Joseph Potentier-Neal, Jason Robock, 
+```
+This is a group project for CMPUT 301 course at the University of Alberta
+Copyright (C) 2018  Anders Johnson, Alex Li, Cristopher Penner, 
+Joseph Potentier-Neal, Jason Robock, 
+```
 
-# This program is free software: you can redistribute it and/or modify
-# it under the terms of the GNU General Public License as published by
-# the Free Software Foundation, either version 3 of the License, or
-# (at your option) any later version.
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
 
-# This program is distributed in the hope that it will be useful,
-# but WITHOUT ANY WARRANTY; without even the implied warranty of
-# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-# GNU General Public License for more details.
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
 
-# You should have received a copy of the [GNU General Public License](https://github.com/CMPUT301F18T19/HADA/blob/master/LICENSE)
-# along with this program.  If not, see <https://www.gnu.org/licenses/>.
-# Author emails:  adj@ualberta.ca, tianyi7@ualberta.ca, capenner@ualberta.ca, potentie@ualberta.ca, argoebel@ualberta.ca, jrobock@ualberta.ca
-`
-
-
+You should have received a copy of the [GNU General Public License](https://github.com/CMPUT301F18T19/HADA/blob/master/LICENSE)
+along with this program.  If not, see <https://www.gnu.org/licenses/>.</br>
+Author emails:  adj@ualberta.ca, tianyi7@ualberta.ca, capenner@ualberta.ca, 
+potentie@ualberta.ca, argoebel@ualberta.ca, jrobock@ualberta.ca
 
