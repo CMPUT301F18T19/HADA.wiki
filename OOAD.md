@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F18T19/HADA/blob/Anders/doc/Model_ver2.png)
+![](https://github.com/CMPUT301F18T19/HADA/blob/master/doc/Model_ver3_final.png)
