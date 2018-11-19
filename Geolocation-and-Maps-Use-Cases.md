@@ -1,6 +1,6 @@
 | **UCID** | G-UC-1 |
 | --- | --- |
-| **Use Case Name** | PatientAddGeoToRecord |
+| **Use Case Name** | AddGeoToRecord |
 | **Participating Actors** | Patient |
 | **Goal** | Patient sets the geographic location of a record. |
 | **Trigger** | Patient selects Set Location option when viewing a record. |
