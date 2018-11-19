@@ -64,7 +64,7 @@
 
 | **UCID** | UP-UC-4 |
 | --- | --- |
-| **Use Case Name** | PatientUploadBodyPhotos |
+| **Use Case Name** | UploadBodyPhotos |
 | **Participating Actors** | Patient |
 | **Goal** | Patient replaces default body photos with ones taken by themselves. |
 | **Trigger** | Patient selects the edit user profile option. |
