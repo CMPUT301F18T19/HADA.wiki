@@ -1,6 +1,6 @@
 | **UCID** | TB-UC-1 |
 | --- | --- |
-| **Use Case Name** | PatientAddProblem |
+| **Use Case Name** | AddProblem |
 | **Participating Actors** | Patient |
 | **Goal** | Patient adds a new problem |
 | **Trigger** | Patient chooses the Add Problem option |
@@ -46,7 +46,7 @@
 
 | **UCID** | TB-UC-2-1 |
 | --- | --- |
-| **Use Case Name** | PatientEditProblem |
+| **Use Case Name** | EditProblem |
 | **Participating Actors** | Patient |
 | **Goal** | Edit details for an existing problem. |
 | **Trigger** | Patient selects Edit Problem option. |
@@ -68,7 +68,7 @@
 
 | **UCID** | TB-UC-2-2 |
 | --- | --- |
-| **Use Case Name** | PatientDeleteProblem |
+| **Use Case Name** | DeleteProblem |
 | **Participating Actors** | Patient |
 | **Goal** | Delete a selected problem from problems list. |
 | **Trigger** | Patient selects the Delete Problem option. |
