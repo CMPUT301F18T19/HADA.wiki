@@ -16,5 +16,5 @@
 * [OOAD](OOAD)
 
 ### Project Part 4
-
+* [Reuse Statement](Reuse-Statement)
 ### Project Part 5
