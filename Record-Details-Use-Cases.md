@@ -90,7 +90,7 @@
 
 | **UCID** | RD-UC-5 |
 | --- | --- |
-| **Use Case Name** | PatientAddProblemBodyLocation |
+| **Use Case Name** | AddProblemBodyLocation |
 | **Participating Actors** | Patient |
 | **Goal** | Patient has a point location on a body-location photo |
 | **Trigger** | Patient selects the add point location option |
@@ -113,7 +113,7 @@
 
 | **UCID** | RD-UC-6 |
 | --- | --- |
-| **Use Case Name** | PatientViewProblemBodyLocation |
+| **Use Case Name** | ViewProblemBodyLocation |
 | **Participating Actors** | Patient |
 | **Goal** | Patient views fullsize image of body-location photos with a point where the problem is. |
 | **Trigger** | Patient selects the body-location photo |
