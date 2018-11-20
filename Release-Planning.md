@@ -173,10 +173,9 @@ Body-locations
 |addBodyLocation |Unassigned    |
 
 
-## Wow Factors
-Not required, but would improve project. 
-- Data encryption
-- Method to allow patients to directly send problems/records to a care provider to comment on them
+## Wow Factor
+Not required, but would improve project.<br> 
+Data encryption: We can use Java's built-in class <a href=https://docs.oracle.com/en/java/javase/11/docs/api/java.base/javax/crypto/Cipher.html>Cipher</a> to encrypt data locally which will be sent to Elasticsearch. Indexes won't be encrypted but the content that is stored will be and the initialization vector will be randomly generated and stored only locally. By using the Cipher class, we will be able to safely store both patient and care provider data. 
 
 
 
