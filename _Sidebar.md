@@ -10,7 +10,7 @@
 * [Geolocation and Maps Use Cases](Geolocation-and-Maps-Use-Cases)
 * [Glossary and Information Sources](Glossary-and-Information-Sources)
 * [Release Planning](Release-Planning)
-* [Storyboard](Storyboard)
+* [Storyboard](https://github.com/CMPUT301F18T19/HADA/blob/master/doc/Projectv2.pdf)
 
 ### Project Part 3
 * [OOAD](OOAD)
