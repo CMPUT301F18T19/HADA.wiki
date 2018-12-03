@@ -21,3 +21,4 @@
 ### Project Part 5
 * [OOAD](OOAD-Part-5)
 * [JavaDoc](https://htmlpreview.github.io/?https://github.com/CMPUT301F18T19/HADA/blob/master/doc/Javadoc/index.html)
+* [Release Planning Spreadsheet](Part-5-Release-Planning-Spreadsheet)
