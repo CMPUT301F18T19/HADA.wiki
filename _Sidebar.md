@@ -23,3 +23,4 @@
 * [JavaDoc](https://htmlpreview.github.io/?https://github.com/CMPUT301F18T19/HADA/blob/master/doc/Javadoc/index.html)
 * [Release Planning Spreadsheet](Part-5-Release-Planning-Spreadsheet)
 * [New User Stories](New-User-Stories)
+* [New Use Cases](New-Use-Cases)
