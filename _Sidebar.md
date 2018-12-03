@@ -24,3 +24,4 @@
 * [Release Planning Spreadsheet](Part-5-Release-Planning-Spreadsheet)
 * [New User Stories](New-User-Stories)
 * [New Use Cases](New-Use-Cases)
+* [Reuse Statement](Reuse-Statement)
