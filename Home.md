@@ -12,7 +12,7 @@ skywolff -- Alex Li (tianyi7)
 
 Vinen88 -- Jason Robock (jrobock)
 
-[![HADA Promo](https://imgur.com/a/xt4Jx1Z)](https://youtu.be/1ulL9tXYDOg)
+[![HADA Promo](http://img.youtube.com/vi/1ulL9tXYDOg/0.jpg)](https://youtu.be/1ulL9tXYDOg)
 
 
 [![HADA.png](https://i.postimg.cc/QMnn21Nq/HADA.png)](https://postimg.cc/JyZqJyky)
