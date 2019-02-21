@@ -6,7 +6,7 @@ argoebel -- Austin Goebel (argoebel)
 
 capenner -- Christopher Penner (capenner)
 
-ImJoeYouKnow -- Joseph Potentier (potentie)
+JoePotentier -- Joseph Potentier (potentie)
 
 skywolff -- Alex Li (tianyi7)
 
